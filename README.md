@@ -24,10 +24,11 @@ Course materials often move through separate folders and cohort conversations. T
 
 - **Public discovery** through search, a filterable course directory, a curriculum map, and the interactive Tower 2 term selector.
 - **Course resource pages** for notes, slides, question banks, and lab materials. Eligible Google Drive links support in-page previews and direct opening according to Drive permissions.
-- **Specialized hubs** for software, industrial attachment, thesis and research, and engineering templates.
+- **IPE Toolkit** for legitimate software links, license information, platform details, and related courses.
 - **Simple contributions** using course-aware email drafts. Administrators review incoming materials and decide what to publish.
 - **Responsive design** with light and dark themes and public navigation that works without a student account.
-- **Protected curation** with administrator MFA, scoped permissions, and explicit public-viewing approval for gallery content.
+- **Role-based curation** with MFA. The Owner manages notices, administrator access, and curriculum. Content Admins maintain academic resources, software, and batch photographs.
+- **Guided publishing** with category-specific fields and draft, preview, and publish actions. Contributors and intended audiences can be assigned to different batches.
 
 [See the feature walkthrough](docs/FEATURES.md)
 
@@ -51,7 +52,7 @@ flowchart LR
 
 ## Production screenshots
 
-These are signed-out captures of the live website. The course resource, industrial attachment, and thesis screens show their live empty states.
+These are signed-out captures of the live website. The course resource screen shows its live empty state.
 
 ![IPE Vault desktop homepage](assets/screenshots/homepage.webp)
 
@@ -60,7 +61,6 @@ These are signed-out captures of the live website. The course resource, industri
 | [Interactive Tower 2 with Level 2 selected](assets/screenshots/tower-2.webp) | [Academic terms](assets/screenshots/academic-terms.webp) |
 | [Course directory](assets/screenshots/course-directory.webp) | [Curriculum process-flow map](assets/screenshots/curriculum-map.webp) |
 | [Course resource interface](assets/screenshots/course-resources.webp) | [IPE Toolkit and Software Corner](assets/screenshots/software-toolkit.webp) |
-| [Industrial Attachment Hub](assets/screenshots/industrial-attachment.webp) | [Thesis and Research Hub](assets/screenshots/thesis-hub.webp) |
 | [Mobile homepage](assets/screenshots/mobile.webp) | [Dark mode](assets/screenshots/dark-mode.webp) |
 
 ## Engineering and digitalization
